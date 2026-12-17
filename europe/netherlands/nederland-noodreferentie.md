@@ -2,8 +2,8 @@
 title: "Nederland — Noodreferentie"
 subtitle: "Wat de overheid plant, en wat jij moet doen, als het internet wegvalt"
 region: "Europa/Nederland"
-version: "0.3"
-date: "2026-11-24"
+version: "0.4"
+date: "2026-12-17"
 author: "Joost Soeterbroek <joost.soeterbroek@gmail.com>"
 repository: "https://github.com/jsoeterbroek/shitfan/"
 language: "nl"
@@ -33,11 +33,11 @@ CONVENTIES
 # Nederland — Noodreferentie
 
 > **Dit document gaat ervan uit dat het internet niet beschikbaar is.** Het vat samen wat de
-> Nederlandse overheid heeft geregeld en geadviseerd, stand 24 november 2026. Als officiële instructies
+> Nederlandse overheid heeft geregeld en geadviseerd, stand 17 december 2026. Als officiële instructies
 > (radio, televisie, sirene, NL-Alert, hulpdiensten) afwijken van dit document: **volg altijd de
 > officiële instructie**.
 
-**Versie 0.3 — 24 november 2026.** Niet-officiële uitgave, samengesteld uit openbare bronnen. Gebruik
+**Versie 0.4 — 17 december 2026.** Niet-officiële uitgave, samengesteld uit openbare bronnen. Gebruik
 **op eigen risico**; de samenstellers aanvaarden **geen aansprakelijkheid**. Zie het colofon achterin.
 
 **Auteur:** Joost Soeterbroek (<joost.soeterbroek@gmail.com>)  
@@ -504,6 +504,11 @@ hebben regionale **coördinatiepunten**.
 - **Besluit:** 9 juli 2025 door de minister van JenV, de VNG en het Veiligheidsberaad.
 - **Proeffase:** **1 januari 2026 – 1 januari 2027**, met ten minste één NSP en één coördinatiepunt per
   veiligheidsregio; ca. **70 gemeenten** doen mee.<sup id="ref-B-33"><a href="#note-B-33">[33]</a></sup>
+- **Praktijkvoortgang, december 2026:** IJsselland rondde op 3 december na **dertien oefeningen** de
+  praktijkfase af; alle elf gemeenten hadden in de praktijk geoefend. Den Haag publiceerde op 16 december
+  de eerste bevindingen uit vier wijken: bestaande buurtnetwerken zijn belangrijk en lokaal maatwerk is
+  nodig. De lokale resultaten gaan naar de landelijke evaluatie; de definitieve landelijke inrichting,
+  financiering en locaties volgen in 2027.<sup id="ref-B-43"><a href="#note-B-43">[43]</a></sup>
 - **Minimumfunctie is eenrichtingsinformatie.** Een 112- of meldfunctie is optioneel. Een NSP heeft
   **geen schuilfunctie, geen opvangfunctie, geen voedselvoorraad**, en de noodstroom is **niet** bedoeld
   om telefoons van inwoners op te laden.<sup id="ref-B-34"><a href="#note-B-34">[34]</a></sup>
@@ -528,6 +533,25 @@ de 72 grotere zijn bewaard. **De huidige staat van de openbare schuilkelders is 
 
 **Bevolkingszorg** is een wettelijke gemeentetaak (Besluit veiligheidsregio's art. 2.1.3): informeren van
 de bevolking, **onderdak en verzorging**, nazorg, slachtofferregistratie en schaderegistratie.<sup id="ref-B-40"><a href="#note-B-40">[40]</a></sup>
+
+### B.9 Landelijke weerbaarheidsaanpak en oefeningen in 2027
+
+- **Top Nationale Weerbaarheid, 23 november 2026:** meer dan **500 bestuurders** van overheid, bedrijven,
+  wetenschap, maatschappelijke organisaties en bewonersinitiatieven kwamen in Amsterdam bijeen. Dit was
+  een bestuurlijke bijeenkomst, **geen grootschalige rampenoefening**.<sup id="ref-B-41"><a href="#note-B-41">[41]</a></sup>
+- **Roadmap:** de deelnemers werkten aan de *Roadmap 'Weerbaarheid tegen langdurige uitval, escalatie met
+  hybride acties en militaire dreigingen'*. Publicatie wordt in het **eerste kwartaal van 2027** verwacht.
+  Het is dus nog geen gepubliceerd nieuw crisisplan.<sup id="ref-B-41-2"><a href="#note-B-41">[41]</a></sup>
+- **Oorlogsscenario van het kabinet:** begin 2027 wil het kabinet aansluiten bij de tweejaarlijkse NAVO
+  Crisis Management Exercise **CMX'27**. Ministers en staatssecretarissen oefenen dan met een
+  computersimulatie van een conflict dat kan escaleren tot een artikel 5-scenario. De Tweede Kamer is
+  gevraagd mee te doen. Getest worden besluitvorming en communicatie, bijvoorbeeld over militair transport
+  via havens, wegen en spoorlijnen en de gevolgen voor ambulances. Er zijn **geen echte weg- of
+  spoorafsluitingen** voor deze simulatie aangekondigd.<sup id="ref-B-42"><a href="#note-B-42">[42]</a></sup>
+- **Week van de Weerbaarheid:** vanaf 2027 wordt deze in de **eerste week van oktober** georganiseerd,
+  met een grote rampenoefening waarbij de hele samenleving wordt betrokken. De precieze invulling is nog
+  niet bekend. Een scenario zonder stroom is door de NCTV als mogelijkheid genoemd, niet als definitief
+  ontwerp. De minister van JenV zei dat het land **niet drie dagen op slot** gaat voor deze oefening.<sup id="ref-B-41-3"><a href="#note-B-41">[41]</a></sup> <sup id="ref-B-42-2"><a href="#note-B-42">[42]</a></sup>
 
 ### Noten
 
@@ -610,6 +634,12 @@ de bevolking, **onderdak en verzorging**, nazorg, slachtofferregistratie en scha
 39. <span id="note-B-39">brief aan de Tweede Kamer, 2026Z10157, 2026-10-26</span> [&#8593;](#ref-B-39)
 
 40. <span id="note-B-40">https://nipv.nl/onderzoek/bevolkingszorg, 2026-10-26</span> [&#8593;](#ref-B-40)
+
+41. <span id="note-B-41">NCTV, "Ruim 500 bestuurders bepalen koers en maken afspraken voor het verhogen van de weerbaarheid in Nederland", 23 november 2026: https://www.nctv.nl/actueel/nieuws/2026/11/23/ruim-500-bestuurders-bepalen-koers-en-maken-afspraken-voor-het-verhogen-van-de-weerbaarheid-in-nederland, 2026-12-17</span> [&#8593;a](#ref-B-41) [&#8593;b](#ref-B-41-2) [&#8593;c](#ref-B-41-3)
+
+42. <span id="note-B-42">RTL, "Nederland bereidt zich voor op grote crisis met oorlogsoefening", 23 november 2026: https://www.rtl.nl/tv/fragmenten/video/65db5690-9e86-4721-a306-502e99e199ce/nederland-bereidt-zich-voor-op-grote; Het Parool, "Kabinet gaat begin 2027 oorlogsscenario oefenen", 23 november 2026: https://www.parool.nl/nederland/kabinet-gaat-begin-2027-oorlogsscenario-oefenen-welke-beslissingen-moeten-we-dan-nemen~bda84aa5/; WNL, "Nationale weerbaarheidsoefening in oktober 2027", 23 november 2026: https://wnl.tv/2026/11/23/nationale-weerbaarheidsoefening-in-oktober-2027-zegt-marc-kuipers-nctv-komend-jaar-belangrijk-jaar, 2026-12-17</span> [&#8593;a](#ref-B-42) [&#8593;b](#ref-B-42-2)
+
+43. <span id="note-B-43">Veiligheidsregio IJsselland, "IJsselland rondt pilot noodsteunpunten af na dertien oefeningen", 16 december 2026: https://www.vrijsselland.nl/ijsselland-rondt-pilot-noodsteunpunten-af-na-dertien-oefeningen/; gemeente Den Haag, "Kracht in de buurt groot tijdens proef Haagse noodsteunpunten", 16 december 2026: https://www.denhaag.nl/pers/kracht-in-de-buurt-groot-tijdens-proef-haagse-noodsteunpunten/, 2026-12-17</span> [&#8593;](#ref-B-43)
 
 ---
 
@@ -3118,6 +3148,13 @@ het aandeel met een noodplan **meer dan verdubbelde**; bijna de helft bespreekt 
 (was minder dan 1 op 5 in 2025); **meer dan 9 op 10** had het informatieboekje gezien, dat bij
 **8,5 miljoen huishoudens** werd bezorgd.<sup id="ref-F-11"><a href="#note-F-11">[11]</a></sup>
 
+**Nieuwste brede voorbereidingsmeting:** in de Risico- en Crisisbarometer najaar 2026 had **40%** van de
+inwoners zelf actie ondernomen om beter voorbereid te zijn, tegen **42%** in de zomer. Voorbeelden zijn
+een noodpakket samenstellen, minder afhankelijk worden van vitale infrastructuur en de digitale
+weerbaarheid vergroten. Het veldwerk vond plaats van **8 tot en met 13 oktober 2026**, vóór de
+Denk vooruit-campagne van november. Deze brede maatstaf is niet rechtstreeks vergelijkbaar met de 44%
+hierboven die een noodpakket had.<sup id="ref-F-13"><a href="#note-F-13">[13]</a></sup>
+
 **Kritiek van de Inspectie:** de risicocommunicatie mist landelijke regie, meetbare doelen en een
 vast budget; het advies verschilt per regio en slechts ongeveer een derde van de inwoners is voorbereid.<sup id="ref-F-12"><a href="#note-F-12">[12]</a></sup>
 
@@ -3146,6 +3183,8 @@ vast budget; het advies verschilt per regio en slechts ongeveer een derde van de
 11. <span id="note-F-11">https://www.rijksoverheid.nl/actueel/nieuws/2026/04/13/steeds-meer-nederlanders-bereiden-zich-voor-op-noodsituatie-door-denk-vooruit, 2026-10-26</span> [&#8593;](#ref-F-11)
 
 12. <span id="note-F-12">https://www.inspectie-jenv.nl/actueel/nieuws/2026/08/27/landelijke-regie-en-duidelijke-doelen-nodig-voor-betere-risicocommunicatie, 2026-10-26</span> [&#8593;](#ref-F-12)
+
+13. <span id="note-F-13">NCTV, "Nederlanders maken zich de meeste zorgen over cyberdreigingen" en Risico- en Crisisbarometer najaar 2026, 17 december 2026: https://www.nctv.nl/actueel/nieuws/2026/12/17/risico-en-crisisbarometer-najaar-2026, 2026-12-17</span> [&#8593;](#ref-F-13)
 
 ---
 
@@ -3552,11 +3591,11 @@ tweede kopie: zo blijven er geen twee versies van dezelfde bron ontstaan.
 | Hoofdstuk | Onderwerp | Aantal bronnen | Noten |
 |---|---|---|---|
 | A | Snelle referentie: alarmering, nummers, radio | 18 | [einde deel A](#note-A-1) |
-| B | Crisisstructuur, GRIP, regio's, hulpdiensten, Defensie, noodrecht | 40 | [einde deel B](#note-B-1) |
+| B | Crisisstructuur, GRIP, regio's, hulpdiensten, Defensie, noodrecht, weerbaarheidsoefeningen | 43 | [einde deel B](#note-B-1) |
 | C | Scenario's (18 typen) | 108 | [einde deel C](#note-C-1) |
 | D | Locaties en infrastructuur | 44 | [einde deel D](#note-D-1) |
 | E | Nationale voorraden en continuïteit | 22 | [einde deel E](#note-E-1) |
-| F | Voorbereiding van huishoudens | 12 | [einde deel F](#note-F-1) |
+| F | Voorbereiding van huishoudens | 13 | [einde deel F](#note-F-1) |
 | G | Recht, rechten en verzekeringen | 11 | [einde deel G](#note-G-1) |
 | H | Checklists | 0 | Geen bronnen; samenvatting van A–G |
 | Appendices | Begrippen, zinnen, contacten, radio, bronnen, versie | 0 | — |
@@ -3580,6 +3619,7 @@ tweede kopie: zo blijven er geen twee versies van dezelfde bron ontstaan.
 
 | Versie | Datum | Wijziging |
 |---|---|---|
+| 0.4 | 2026-12-17 | Top Nationale Weerbaarheid, aangekondigde oefeningen in 2027, noodsteunpuntpilots en Risico- en Crisisbarometer najaar 2026 verwerkt. |
 | 0.3 | 2026-11-24 | DNB OFS najaar 2026 verwerkt: digitale verstoringen, betaalvoorbereiding en crisisoefeningen. |
 | 0.2 | 2026-11-24 | Publicatiegegevens bijgewerkt: datum, auteur en documentlocatie. |
 | 0.1 | 2026-10-26 | Eerste opzet: structuur, kerngegevens, bronnen. |
@@ -3615,7 +3655,7 @@ juistheid, volledigheid, actualiteit of geschiktheid voor een bepaald doel.
 gemeente of een hulpdienst. Aan dit document kunnen **geen rechten** worden ontleend.
 
 **Actualiteit.** De gegevens zijn gecontroleerd op de bij elke bron vermelde ophaaldatum; deze uitgave
-bevat bronnen tot en met **24 november 2026**. Telefoonnummers, radiofrequenties, wetgeving,
+bevat bronnen tot en met **17 december 2026**. Telefoonnummers, radiofrequenties, wetgeving,
 crisisplannen en locaties veranderen. Controleer bij twijfel altijd de oorspronkelijke bron en de
 officiële kanalen.
 
@@ -3639,6 +3679,6 @@ vermeld.
 > document. **Volg bij een crisis altijd de officiële instructies** van radio, sirene, NL-Alert,
 > hulpdiensten, gemeente en veiligheidsregio.
 
-*Versie 0.3 — 24 november 2026. Samengesteld uit openbare bronnen; geen officiële overheidspublicatie.
+*Versie 0.4 — 17 december 2026. Samengesteld uit openbare bronnen; geen officiële overheidspublicatie.
 Gebruik op eigen risico; geen aansprakelijkheid. Volg bij een crisis altijd de officiële instructies.*
 
