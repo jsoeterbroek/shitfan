@@ -3,6 +3,7 @@
 # committing them. The Markdown file stays the single source of truth.
 #europe/*/*.pdf
 europe/*/*.zim
+!europe/netherlands/nederland-noodreferentie-0.4.zim
 africa/*/*.pdf
 africa/*/*.zim
 
