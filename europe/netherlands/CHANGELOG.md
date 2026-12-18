@@ -1,7 +1,8 @@
 # Changelog
 
-## 0.4 — 2026-12-17
+## 0.4 — 2026-12-18
 
+- Omvang van het staatsnoodrecht en noodbepalingen in de Telecommunicatiewet toegevoegd.
 - Top Nationale Weerbaarheid van 23 november 2026 verwerkt.
 - Aangekondigde NAVO-oefening CMX'27 en Week van de Weerbaarheid in 2027 toegevoegd.
 - Voortgang van de noodsteunpuntpilots in IJsselland en Den Haag toegevoegd.

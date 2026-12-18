@@ -3,7 +3,7 @@ title: "Nederland — Noodreferentie"
 subtitle: "Wat de overheid plant, en wat jij moet doen, als het internet wegvalt"
 region: "Europa/Nederland"
 version: "0.4"
-date: "2026-12-17"
+date: "2026-12-18"
 author: "Joost Soeterbroek <joost.soeterbroek@gmail.com>"
 repository: "https://github.com/jsoeterbroek/shitfan/"
 language: "nl"
@@ -33,11 +33,11 @@ CONVENTIES
 # Nederland — Noodreferentie
 
 > **Dit document gaat ervan uit dat het internet niet beschikbaar is.** Het vat samen wat de
-> Nederlandse overheid heeft geregeld en geadviseerd, stand 17 december 2026. Als officiële instructies
+> Nederlandse overheid heeft geregeld en geadviseerd, stand 18 december 2026. Als officiële instructies
 > (radio, televisie, sirene, NL-Alert, hulpdiensten) afwijken van dit document: **volg altijd de
 > officiële instructie**.
 
-**Versie 0.4 — 17 december 2026.** Niet-officiële uitgave, samengesteld uit openbare bronnen. Gebruik
+**Versie 0.4 — 18 december 2026.** Niet-officiële uitgave, samengesteld uit openbare bronnen. Gebruik
 **op eigen risico**; de samenstellers aanvaarden **geen aansprakelijkheid**. Zie het colofon achterin.
 
 **Auteur:** Joost Soeterbroek (<joost.soeterbroek@gmail.com>)  
@@ -453,9 +453,17 @@ uitzonderingstoestanden en zijn dus **niet** afhankelijk van een uitgeroepen noo
 rechtspleging, Vreemdelingenwet art. 111, **Wet verplaatsing bevolking**, **Wet veiligheidsregio's
 art. 53–54**, Noodwet financieel verkeer, **Kaderwet dienstplicht art. 19 lid 1**, Inkwartieringswet,
 **Distributiewet**, **Vorderingswet**, **Prijzennoodwet**, **Noodwet voedselvoorziening**, Noodwet
-arbeidsvoorziening, Noodwet geneeskundigen en Omgevingswet art. 19.18–19.19.
+arbeidsvoorziening, Noodwet geneeskundigen, **Telecommunicatiewet art. 14.4 lid 1–2** en Omgevingswet
+art. 19.18–19.19.
 **Bijlage B** voegt toe: Wbbbg art. 10–28, Oorlogswet art. 24–53, Onteigeningswet en **Mediawet 2008
 art. 6.26 lid 2** (beperking van de omroep).<sup id="ref-B-29"><a href="#note-B-29">[29]</a></sup>
+
+**Telecom apart activeren:** artikel 14.2 Telecommunicatiewet maakt ook **separate toepassing** van
+artikel 14.4, leden 1–3, mogelijk voor heel Nederland of een deel ervan, zonder afkondiging van een
+noodtoestand. Het koninklijk besluit wordt op voordracht van de premier genomen; onverwijld volgt een
+voortduringswet. Verwerping door de Staten-Generaal beëindigt de werking onverwijld. De bepalingen
+moeten ook bij koninklijk besluit buiten werking worden gesteld zodra de omstandigheden dat
+toelaten.<sup id="ref-B-44"><a href="#note-B-44">[44]</a></sup>
 
 **Belangrijk voor jou:**
 - **Wet veiligheidsregio's art. 53** laat de **commissaris van de Koning** bindende aanwijzingen geven
@@ -640,6 +648,8 @@ de bevolking, **onderdak en verzorging**, nazorg, slachtofferregistratie en scha
 42. <span id="note-B-42">RTL, "Nederland bereidt zich voor op grote crisis met oorlogsoefening", 23 november 2026: https://www.rtl.nl/tv/fragmenten/video/65db5690-9e86-4721-a306-502e99e199ce/nederland-bereidt-zich-voor-op-grote; Het Parool, "Kabinet gaat begin 2027 oorlogsscenario oefenen", 23 november 2026: https://www.parool.nl/nederland/kabinet-gaat-begin-2027-oorlogsscenario-oefenen-welke-beslissingen-moeten-we-dan-nemen~bda84aa5/; WNL, "Nationale weerbaarheidsoefening in oktober 2027", 23 november 2026: https://wnl.tv/2026/11/23/nationale-weerbaarheidsoefening-in-oktober-2027-zegt-marc-kuipers-nctv-komend-jaar-belangrijk-jaar, 2026-12-17</span> [&#8593;a](#ref-B-42) [&#8593;b](#ref-B-42-2)
 
 43. <span id="note-B-43">Veiligheidsregio IJsselland, "IJsselland rondt pilot noodsteunpunten af na dertien oefeningen", 16 december 2026: https://www.vrijsselland.nl/ijsselland-rondt-pilot-noodsteunpunten-af-na-dertien-oefeningen/; gemeente Den Haag, "Kracht in de buurt groot tijdens proef Haagse noodsteunpunten", 16 december 2026: https://www.denhaag.nl/pers/kracht-in-de-buurt-groot-tijdens-proef-haagse-noodsteunpunten/, 2026-12-17</span> [&#8593;](#ref-B-43)
+
+44. <span id="note-B-44">Telecommunicatiewet, hoofdstuk 14: https://wetten.overheid.nl/BWBR0009950/2026-08-15/0/Hoofdstuk14; Kamerstuk 29668, nr. 74: https://zoek.officielebekendmakingen.nl/kst-29668-74.html, 2026-12-18</span> [&#8593;](#ref-B-44)
 
 ---
 
@@ -2702,6 +2712,18 @@ voor het eerst automatisch op het echte criterium van 3,00 m.<sup id="ref-D-26">
   wifi/VoLTE.<sup id="ref-D-39"><a href="#note-D-39">[39]</a></sup>
 - **Amateurradio:** crisisplannen noemen "inzet radiozendamateurs (DARES)" als alternatief
   communicatiekanaal, op basis van een convenant met de veiligheidsregio's.<sup id="ref-D-40"><a href="#note-D-40">[40]</a></sup>
+- **Noodbevoegdheden:** hoofdstuk 14 van de **Telecommunicatiewet** dekt telecommunicatie van en naar
+  het buitenland, publiekswaarschuwingen zoals NL-Alert en communicatie met hulpdiensten (art. 14.1).
+  Na activering bij koninklijk besluit kan de minister bindende aanwijzingen geven over de
+  instandhouding en exploitatie van openbare netwerken, het verzorgen en gebruiken van diensten en het
+  gebruik van radioapparaten, inclusief beperking of beëindiging daarvan (art. 14.2–14.4). De artikelen
+  14.3–14.6 regelen afstemming met Defensie, medewerking aan het burgerlijk of militair gezag en
+  voorbereiding op buitengewone omstandigheden. Zie B.7 voor activering en parlementaire controle.<sup id="ref-D-45"><a href="#note-D-45">[45]</a></sup>
+- **Voorbereiding door aanbieders:** de Regeling voorbereiding buitengewone omstandigheden sector
+  telecommunicatie 2007 verplicht aangewezen aanbieders tot contactpersonen, deelname aan overleg en
+  oefeningen, beveiliging van aangewezen vitale bedrijfsonderdelen en jaarlijkse rapportage over
+  continuïteit en crisismanagement. Ze moeten ook een voorziening hebben waarmee door de minister
+  aangewezen nummers bij netwerkcongestie gebruik van het netwerk kunnen blijven maken.<sup id="ref-D-46"><a href="#note-D-46">[46]</a></sup>
 
 ### D.10 Transport
 
@@ -2827,6 +2849,10 @@ voor het eerst automatisch op het echte criterium van 3,00 m.<sup id="ref-D-26">
 43. <span id="note-D-43">Regionaal rampenbestrijdingsplan hoogwater (concept) 2026, 2026-10-26</span> [&#8593;](#ref-D-43)
 
 44. <span id="note-D-44">https://www.rijkswaterstaat.nl/wegen/ongeval-en-pech/vaste-uitwijkroutes, 2026-10-26</span> [&#8593;](#ref-D-44)
+
+45. <span id="note-D-45">Telecommunicatiewet, hoofdstuk 14: https://wetten.overheid.nl/BWBR0009950/2026-08-15/0/Hoofdstuk14, 2026-12-18</span> [&#8593;](#ref-D-45)
+
+46. <span id="note-D-46">Regeling voorbereiding buitengewone omstandigheden sector telecommunicatie 2007: https://wetten.overheid.nl/BWBR0023117/2014-04-01/, 2026-12-18</span> [&#8593;](#ref-D-46)
 
 ---
 
@@ -3192,6 +3218,11 @@ vast budget; het advies verschilt per regio en slechts ongeveer een derde van de
 
 ### G.1 Noodwetgeving
 
+Deze tabel is een selectie. Het ministerie van JenV beschrijft de moderniseringsopgave als **ongeveer
+70 wetten verspreid over vrijwel alle departementen**. Dat zijn zowel wetten die geheel voor
+buitengewone omstandigheden zijn geschreven als gewone sectorwetten met afzonderlijke noodartikelen;
+het is dus geen vast aantal wetten met "noodwet" in de titel.<sup id="ref-G-12"><a href="#note-G-12">[12]</a></sup>
+
 | Wet / instrument | Wat het regelt |
 |---|---|
 | **Wet veiligheidsregio's** | Taken en bevoegdheden van veiligheidsregio's, burgemeester en voorzitter; brandweer, GHOR, rampenbestrijding. |
@@ -3199,6 +3230,7 @@ vast budget; het advies verschilt per regio en slechts ongeveer een derde van de
 | **Wet buitengewone bevoegdheden burgerlijk gezag** | Bevoegdheden bij uitzonderingstoestand. |
 | **Oorlogswet voor Nederland** | Staat van oorlog en oorlogsgevaar; militaire bevoegdheden. |
 | **Coördinatiewet uitzonderingstoestanden** | Procedures voor in- en buitenwerkingstelling van uitzonderingstoestanden. |
+| **Telecommunicatiewet, hoofdstuk 14** | Publiekswaarschuwing en communicatie met hulpdiensten; na activering bindende aanwijzingen over netwerken, diensten en radioapparaten; medewerking aan burgerlijk of militair gezag; voorbereiding op buitengewone omstandigheden.<sup id="ref-G-13"><a href="#note-G-13">[13]</a></sup> |
 | **Wet publieke gezondheid** | Bevoegdheden bij infectieziekten en pandemieën. |
 | **Cyberbeveiligingswet (Cbw, NIS2)** | Zorg- en meldplicht voor essentiële en belangrijke entiteiten (sinds 15-08-2026). |
 | **Wet weerbaarheid kritieke entiteiten (Wwke, CER)** | Weerbaarheid van kritieke entiteiten (sinds 15-08-2026). |
@@ -3363,6 +3395,10 @@ geen nieuwe wet van kracht.**<sup id="ref-G-9"><a href="#note-G-9">[9]</a></sup>
 10. <span id="note-G-10">https://wetten.overheid.nl/BWBR0009637/2021-07-01, 2026-10-26</span> [&#8593;](#ref-G-10)
 
 11. <span id="note-G-11">https://www.rijksoverheid.nl/themas/economie/afhandeling-schade-bij-rampen/wet-tegemoetkoming-schade-bij-rampen, 2026-10-26</span> [&#8593;](#ref-G-11)
+
+12. <span id="note-G-12">Beslisnota bij Kamerbrief over voortgang modernisering staatsnoodrecht, 20 april 2026, bijlage bij Kamerstuk 29668, nr. 74: https://zoek.officielebekendmakingen.nl/blg-1251973.pdf; beleidskompas wijziging Coördinatiewet uitzonderingstoestanden: https://www.internetconsultatie.nl/cwu/document/12531, 2026-12-18</span> [&#8593;](#ref-G-12)
+
+13. <span id="note-G-13">Telecommunicatiewet, hoofdstuk 14: https://wetten.overheid.nl/BWBR0009950/2026-08-15/0/Hoofdstuk14, 2026-12-18</span> [&#8593;](#ref-G-13)
 
 ---
 
@@ -3591,12 +3627,12 @@ tweede kopie: zo blijven er geen twee versies van dezelfde bron ontstaan.
 | Hoofdstuk | Onderwerp | Aantal bronnen | Noten |
 |---|---|---|---|
 | A | Snelle referentie: alarmering, nummers, radio | 18 | [einde deel A](#note-A-1) |
-| B | Crisisstructuur, GRIP, regio's, hulpdiensten, Defensie, noodrecht, weerbaarheidsoefeningen | 43 | [einde deel B](#note-B-1) |
+| B | Crisisstructuur, GRIP, regio's, hulpdiensten, Defensie, noodrecht, weerbaarheidsoefeningen | 44 | [einde deel B](#note-B-1) |
 | C | Scenario's (18 typen) | 108 | [einde deel C](#note-C-1) |
-| D | Locaties en infrastructuur | 44 | [einde deel D](#note-D-1) |
+| D | Locaties en infrastructuur | 46 | [einde deel D](#note-D-1) |
 | E | Nationale voorraden en continuïteit | 22 | [einde deel E](#note-E-1) |
 | F | Voorbereiding van huishoudens | 13 | [einde deel F](#note-F-1) |
-| G | Recht, rechten en verzekeringen | 11 | [einde deel G](#note-G-1) |
+| G | Recht, rechten en verzekeringen | 13 | [einde deel G](#note-G-1) |
 | H | Checklists | 0 | Geen bronnen; samenvatting van A–G |
 | Appendices | Begrippen, zinnen, contacten, radio, bronnen, versie | 0 | — |
 
@@ -3610,7 +3646,7 @@ tweede kopie: zo blijven er geen twee versies van dezelfde bron ontstaan.
   netbeheernederland.nl, tennet.eu, ncsc.nl, meldkamersamenwerking.nl, ams-ix.net, ACM.
 - **Weer, gezondheid en samenleving** — knmi.nl, rivm.nl (hitteplan), vzinfo.nl, ambulancezorg.nl,
   ggdghor.nl, 113.nl, inspectie-jenv.nl.
-- **Recht en verzekeringen** — wetten.overheid.nl (o.a. BWBR0027466, BWBR0007981, BWBR0009637),
+- **Recht en verzekeringen** — wetten.overheid.nl (o.a. BWBR0027466, BWBR0007981, BWBR0009950, BWBR0009637),
   ZLM-polisvoorwaarden, NHT-jaarverslag, stowa.nl, rvo.nl.
 - **Veiligheid en industrie** — seveso-plus.nl, risicokaart.nl, prorail.nl, brandweer.nl, vnog.nl,
   diereninrampen.nl, rodekruis.nl.
