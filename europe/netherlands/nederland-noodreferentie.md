@@ -1363,6 +1363,21 @@ omhooggedrukt.
 
 #### C.8.2 Officieel plan
 
+- **Voedsel — crisisplanning:** het ministerie van LVVN, het **CBL** en andere ketenpartners werken
+  aan het **Landelijk Crisisplan Voedselzekerheid (LCP-V)**. Het plan moet de rollen en
+  verantwoordelijkheden in de voedselketen verduidelijken bij scenario's van een lokale verstoring
+  tot een nationale ramp of oorlog. Het plan is nog in ontwikkeling; dit is dus geen gepubliceerd
+  operationeel plan.<sup id="ref-C-109"><a href="#note-C-109">[109]</a></sup>
+- **Voedsel — wettelijke weerbaarheid:** de **Regeling weerbaarheid kritieke entiteiten
+  levensmiddelensector** geldt sinds **21 oktober 2026** voor door LVVN aangewezen kritieke
+  entiteiten in productie, verwerking en distributie. De aanwijzingen zijn vertrouwelijk; de regeling
+  geldt niet automatisch voor de hele sector. Een kritieke entiteit moet een incident dat de
+  essentiële dienst aanzienlijk verstoort of kan verstoren in beginsel binnen **24 uur na
+  kennisname** melden. De drempels zijn: minimaal **25%** van de essentiële dienst in Nederland
+  gedurende minimaal **24 uur**, minimaal **50%** gedurende minimaal **12 uur**, volledige
+  onderbreking gedurende minimaal **6 uur**, of een locatie of faciliteit van de kritieke
+  infrastructuur die minimaal **24 uur** niet operationeel is. De drempels gelden ook als zo'n
+  onderbreking redelijkerwijs wordt verwacht.<sup id="ref-C-110"><a href="#note-C-110">[110]</a></sup>
 - **Olie:** **COVA** houdt strategische voorraden aan volgens IEA (90 dagen netto-import) en EU
   (richtlijn 2009/119/EG). Verplichting 2025–2026: **4.100 kt** olie-equivalent; werkelijke voorraad
   eind 2025: **3.933 kt**; minimum berekend: 2.306 kt. Deel ligt in **België en Duitsland**, in
@@ -2480,6 +2495,10 @@ lift.
 107. <span id="note-C-107">Landelijk Crisisplan Hoogwater en Overstromingen, 2026, 2026-10-26</span> [&#8593;](#ref-C-107)
 
 108. <span id="note-C-108">https://www.dcc-ienw.nl/themas/noodhulp/noodpompen, 2026-10-26</span> [&#8593;](#ref-C-108)
+
+109. <span id="note-C-109">CBL, "Uitgelicht: De rol van de supermarkt- en foodservicebranche in een weerbare voedselvoorziening", 17 oktober 2026: https://www.cbl.nl/uitgelicht-de-rol-van-de-supermarkt-en-foodservicebranche-in-een-weerbare-voedselvoorziening/, 2026-12-18</span> [&#8593;](#ref-C-109)
+
+110. <span id="note-C-110">Staatscourant 2026, 35446 — Regeling weerbaarheid kritieke entiteiten levensmiddelensector, 19 oktober 2026; gepubliceerd 20 oktober 2026, in werking 21 oktober 2026: https://zoek.officielebekendmakingen.nl/stcrt-2026-35446.html, 2026-12-18</span> [&#8593;](#ref-C-110)
 
 ---
 
