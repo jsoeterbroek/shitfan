@@ -118,6 +118,7 @@ if [[ "$TARGET" == "all" || "$TARGET" == "zim" ]]; then
     --tags="uk;emergency;civil-contingencies;offline;resilience" \
     --creator="Project shitfan" \
     --publisher="Project shitfan" \
+    --skip-libmagic-check \
     "$STAGE/content" "${OUTDIR}/${BASE}.zim"
   echo "wrote ${OUTDIR}/${BASE}.zim"
 fi

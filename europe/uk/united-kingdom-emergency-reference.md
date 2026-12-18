@@ -2,8 +2,8 @@
 title: "United Kingdom — Emergency Reference"
 subtitle: "What the government plans, and what to do, when the internet is down"
 region: "Europe/United Kingdom"
-version: "0.1"
-date: "2026-10-26"
+version: "0.2"
+date: "2026-12-18"
 language: "en"
 status: draft
 ---
@@ -29,11 +29,11 @@ CONVENTIONS
 # United Kingdom — Emergency Reference
 
 > **This document assumes the internet is unavailable.** It summarises what the UK government,
-> devolved administrations and local responders have planned and advised, as of 26 October 2026.
+> devolved administrations and local responders have planned and advised, as of 18 December 2026.
 > If official instructions (radio, TV, Emergency Alert, emergency services) differ from this
 > document, **follow the official instruction**.
 
-**Version 0.1 — 26 October 2026.** Unofficial publication, compiled from public sources. Use **at
+**Version 0.2 — 18 December 2026.** Unofficial publication, compiled from public sources. Use **at
 your own risk**; the compilers accept **no liability**. See the colophon at the end.
 
 ---
@@ -107,7 +107,10 @@ networks fail. Write your local frequencies on the radio now.
 | FM | **Commercial and community radio** | Local travel and information | Many carry local emergency messages |
 | DAB+ | All BBC and most commercial stations | Same content, better sound | Needs power; less useful in a blackout |
 | TV | **BBC One / ITV / Channel 4 / Channel 5** | Public information broadcasts | Fails when power or transmission fails |
-| Longwave | **BBC Radio 4 on 198 kHz** | National coverage from a single transmitter | Longwave still carries Radio 4; check whether your radio receives it [VERIFY: longwave has been discussed for closure] |
+
+**BBC Radio 4 longwave has ended.** The **198 kHz service closed on 27 June 2026** because the
+broadcast equipment was reaching the end of its life. Do not rely on it as an emergency fallback;
+use Radio 4 on **FM or DAB**, or another BBC local or national radio service.<sup id="ref-A-6"><a href="#note-A-6">[6]</a></sup>
 
 **Why radio:** Emergency Alerts need a 4G or 5G mast, and TV needs power and a signal. A radio on
 batteries or a dynamo needs neither.
@@ -139,6 +142,7 @@ frequency of any community station for your area.
 3. <span id="note-A-3">[https://beready.campaign.gov.uk/be-informed-about-hazards/](https://beready.campaign.gov.uk/be-informed-about-hazards/) — unless there is an obvious risk to a building, going inside and seeking information is often the safest action. Retrieved 2026-10-26.</span> [&#8593;](#ref-A-3)
 4. <span id="note-A-4">[https://www.gov.uk/alerts/how-alerts-work](https://www.gov.uk/alerts/how-alerts-work) — alerts are broadcast from mobile masts; no data or wifi needed; free and no sign-up; 4G and 5G only; will not arrive if the device is off, on 2G/3G, wifi-only or incompatible; iPhone iOS 14.5+ or Android 11+; no phone number or location collected. Retrieved 2026-10-26.</span> [&#8593;](#ref-A-4)
 5. <span id="note-A-5">[https://beready.campaign.gov.uk/be-ready-for-emergencies/](https://beready.campaign.gov.uk/be-ready-for-emergencies/) — for updates during outages, write down the frequencies of the national and local radio stations you use for news; a battery or wind-up FM radio is part of the official kit. Retrieved 2026-10-26.</span> [&#8593;](#ref-A-5)
+6. <span id="note-A-6">BBC, "Closure of Radio 4 on Long Wave (LW)", 11 May 2026 — the service closed on 27 June 2026; FM and DAB are the broadcast alternatives. [https://www.bbc.co.uk/reception/work-warning/news/radio4lw](https://www.bbc.co.uk/reception/work-warning/news/radio4lw). Retrieved 2026-12-18.</span> [&#8593;](#ref-A-6)
 
 ---
 
@@ -222,7 +226,6 @@ risks reassessed more often.
 <sup id="ref-B-6"><a href="#note-B-6">[6]</a></sup>
 
 The register contains **87 standalone risks plus 8 linked scenarios — 95 risks in total**.<sup id="ref-B-13"><a href="#note-B-13">[13]</a></sup>
-<sup id="ref-B-15"><a href="#note-B-15">[15]</a></sup>
 
 For each risk the NRR sets out a **reasonable worst-case scenario** — not a prediction, but the worst
 plausible manifestation once highly unlikely variations are discounted.
@@ -243,7 +246,6 @@ terrorist and state threats including CBRN; digital failure; space-based service
 fluvial and surface water); low temperatures and snow; heatwaves; and cyber attacks. About
 **6.3 million properties in England** lie in areas at flood risk from one or more sources.
 <sup id="ref-B-14"><a href="#note-B-14">[14]</a></sup>
-<sup id="ref-B-16"><a href="#note-B-16">[16]</a></sup>
 
 **What changed in 2026.** The NRR 2026 adds, among others:
 
@@ -260,10 +262,15 @@ needed", and a refreshed Expert Advisory Programme is used to challenge "groupth
 <sup id="ref-B-9"><a href="#note-B-9">[9]</a></sup>
 <sup id="ref-B-10"><a href="#note-B-10">[10]</a></sup>
 
-Announcements alongside the 2026 edition included a national public awareness campaign, a formalised
-role for regional mayors in local resilience under a consultation on the Civil Contingencies Act
-2004, and the largest UK home defence exercise in decades — **Exercise ALBISTON SHADOW** — planned for
-2027 to test hybrid attacks.<sup id="ref-B-11"><a href="#note-B-11">[11]</a></sup>
+Announcements alongside the 2026 edition included a national public awareness campaign, a proposed
+formalised role for regional mayors in local resilience examined through a call for views on the Civil
+Contingencies Act 2004, and the largest UK home defence exercise in decades — **Exercise ALBISTON
+SHADOW** — planned for 2027 to test hybrid attacks.<sup id="ref-B-11"><a href="#note-B-11">[11]</a></sup>
+
+**Civil Contingencies Act review status.** The Call for Views ran from **14 July to 5 October 2026**.
+The post-implementation review is due to report in **March 2027**. It is considering local resilience
+structures, strategic authorities and mayors, national arrangements and Part 2 powers. No new mayoral
+resilience duty has yet been created by this review.<sup id="ref-B-17"><a href="#note-B-17">[17]</a></sup>
 
 The NRR is written for responders and businesses. Household advice sits separately on
 **GOV.UK/Prepare** and the **Be Ready** campaign, and each LRF's Community Risk Register is the local
@@ -282,6 +289,11 @@ picture.<sup id="ref-B-12"><a href="#note-B-12">[12]</a></sup>
 - In a live incident the response is coordinated through the police (who normally chair the
   multi-agency "gold" command) unless the incident is led by another agency — for example the
   Environment Agency for flooding of main rivers, or a local authority for rest centres.
+- **National Resilience Standards version 4.0** were published on **26 November 2026**. They are
+  non-statutory and add dedicated standards for **human aspects** and **continual improvement**. A new
+  LRF peer-review protocol was launched alongside them, with the first reviews due in 2027. The
+  government's 17 December Grenfell progress announcement reported **38 of 61 recommendations
+  completed**.<sup id="ref-B-18"><a href="#note-B-18">[18]</a></sup>
 
 ### B.5 Emergency services
 
@@ -312,6 +324,10 @@ may be advised to make your own way to an urgent treatment centre or emergency d
   It covers **MACC** (civil authorities, e.g. flood defences), **MAGD** (government departments) and
   **MCPA** (the police, including counter-terrorism). It is provided on request, is normally
   temporary, and is paid for by the requesting authority where a statutory duty exists.
+- In December 2026 **Standing Joint Command was renamed Homeland Joint Command (HJC)** and gained a
+  new operations centre in Aldershot. HJC brings together more than **19,000 military and civilian
+  personnel** for homeland defence, including protection against sabotage, cyber and terrorist attacks;
+  it also commands the Armed Forces' contribution to civil emergencies such as floods and wildfires.<sup id="ref-B-19"><a href="#note-B-19">[19]</a></sup>
 - The **Armed Forces reserves** can be called out under the Reserve Forces Act 1996 for national
   danger, warlike operations and certain other purposes.
 - The UK's **nuclear deterrent** is **Trident**, based on four Vanguard-class submarines at HM Naval
@@ -360,6 +376,11 @@ may be advised to make your own way to an urgent treatment centre or emergency d
 12. <span id="note-B-12">[https://www.gov.uk/government/publications/national-risk-register-2026](https://www.gov.uk/government/publications/national-risk-register-2026) — the NRR is aimed at practitioners; household information is on GOV.UK/Prepare; local risks are in each Community Risk Register. Retrieved 2026-10-26.</span> [&#8593;](#ref-B-12)
 13. <span id="note-B-13">[https://assets.publishing.service.gov.uk/media/6a50d66b1228eb26a4cab76c/National_Risk_Register_2026.pdf](https://assets.publishing.service.gov.uk/media/6a50d66b1228eb26a4cab76c/National_Risk_Register_2026.pdf) — 87 standalone risks plus 8 linked scenarios (95 risks) in the 2026 edition. Retrieved 2026-10-26.</span> [&#8593;](#ref-B-13)
 14. <span id="note-B-14">[https://assets.publishing.service.gov.uk/media/6a7c4412aadaaddf89b6e484/A_Guide_to_the_2026_National_Risk_Register.pdf](https://assets.publishing.service.gov.uk/media/6a7c4412aadaaddf89b6e484/A_Guide_to_the_2026_National_Risk_Register.pdf) — most significant 2026 risks: pandemic (disease X, catastrophic, 5–25% likelihood), water infrastructure failure with impact raised to catastrophic, national power outage, national gas and electricity shortfall, conflict and global instability, terrorist and state threats including CBRN, digital failure, space-based services, flooding, low temperatures, heatwaves and cyber; about 6.3 million properties in England at flood risk. Retrieved 2026-10-26.</span> [&#8593;](#ref-B-14)
+15. <span id="note-B-15">[https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/](https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/) — call 999 only for a life-threatening emergency; calling 999 does not guarantee an ambulance and you may be advised to make your own way. Retrieved 2026-10-26.</span> [&#8593;](#ref-B-15)
+16. <span id="note-B-16">[https://beready.campaign.gov.uk/be-informed-about-hazards/](https://beready.campaign.gov.uk/be-informed-about-hazards/) — pay attention to official sources; check local radio, local TV and reliable online sources; beware misleading information online. Retrieved 2026-10-26.</span> [&#8593;](#ref-B-16)
+17. <span id="note-B-17">Cabinet Office, "Civil Contingencies Act 2004: Call for Views" — ran 14 July to 5 October 2026 and informs the 2027 post-implementation review: [https://www.gov.uk/government/calls-for-evidence/civil-contingencies-act-2004-call-for-views/civil-contingencies-act-2004-call-for-views-html](https://www.gov.uk/government/calls-for-evidence/civil-contingencies-act-2004-call-for-views/civil-contingencies-act-2004-call-for-views-html); Scottish Government progress update, 26 November 2026 — review due to report in March 2027: [https://www.gov.scot/publications/uk-covid-19-inquiry-module-reports-scottish-government-progress-update-november-2026/pages/4/](https://www.gov.scot/publications/uk-covid-19-inquiry-module-reports-scottish-government-progress-update-november-2026/pages/4/). Retrieved 2026-12-18.</span> [&#8593;](#ref-B-17)
+18. <span id="note-B-18">Cabinet Office, National Resilience Standards for LRFs, version 4.0, updated 26 November 2026 — non-statutory status, human aspects and continual improvement: [https://www.gov.uk/government/publications/national-resilience-standards-for-local-resilience-forums-lrfs/national-resilience-standards-for-local-resilience-forums-lrfs-version-40-november-2026-html](https://www.gov.uk/government/publications/national-resilience-standards-for-local-resilience-forums-lrfs/national-resilience-standards-for-local-resilience-forums-lrfs-version-40-november-2026-html); Grenfell response and recovery progress report, 16 December 2026 — peer-review protocol and first reviews in 2027: [https://www.gov.uk/government/publications/grenfell-tower-inquiry-government-progress-report-december-2026/progress-report-december-2026-response-and-recovery](https://www.gov.uk/government/publications/grenfell-tower-inquiry-government-progress-report-december-2026/progress-report-december-2026-response-and-recovery); MHCLG announcement, 17 December 2026 — 38 of 61 recommendations complete: [https://www.gov.uk/government/news/stronger-emergency-preparedness-to-improve-building-safety](https://www.gov.uk/government/news/stronger-emergency-preparedness-to-improve-building-safety). Retrieved 2026-12-18.</span> [&#8593;](#ref-B-18)
+19. <span id="note-B-19">Ministry of Defence, "UK launches new military command centre to boost homeland defence", December 2026 — Standing Joint Command renamed Homeland Joint Command, new Aldershot operations centre, more than 19,000 personnel, homeland defence and civil-emergency role: [https://www.gov.uk/government/news/uk-launches-new-military-command-centre-to-boost-homeland-defence](https://www.gov.uk/government/news/uk-launches-new-military-command-centre-to-boost-homeland-defence). Retrieved 2026-12-18.</span> [&#8593;](#ref-B-19)
 
 ---
 
@@ -436,6 +457,12 @@ Each scenario uses the same sub-structure:
   "gold" command. Rest centres and emergency accommodation are arranged by the local council.
 - **Warning lead times:** a flood alert is normally issued **2 to 12 hours** before flooding; a flood
   warning **30 minutes to 2 hours** before.<sup id="ref-C-3"><a href="#note-C-3">[3]</a></sup>
+- **Strategy consultation (England):** on **8 December 2026** the Environment Agency opened
+  consultation on a new Flood and Coastal Erosion Risk Management Strategy intended to set direction
+  from 2027. It covers local partnerships, forecasting and warnings, household preparedness, insurance,
+  infrastructure and nature-based measures; the consultation closes **12 January 2027**, so these are
+  proposals rather than completed changes. The announcement also confirms **£4.2 billion** of
+  investment between April 2026 and March 2029, intended to benefit **200,000 properties**.<sup id="ref-C-51"><a href="#note-C-51">[51]</a></sup>
 
 #### C.1.3 Warning
 
@@ -624,6 +651,11 @@ Fire and rescue services lead the response, supported by landowners (Forestry En
 Land Scotland, Natural Resources Wales, National Trust), the police for evacuation and road closures,
 and local authorities for rest centres. Fire-danger ratings are issued by the Met Office and the fire
 services. [VERIFY: current fire severity index source]
+
+**Wales:** on **27 November 2026** the Welsh Government announced **£500,000** for the three Welsh fire
+and rescue services to replace and replenish wildfire-specific protective equipment. The Chief Fire and
+Rescue Adviser and Inspector is reviewing preparedness, deployment, control-room operations and
+firefighter health and safety after the 2026 wildfires; publication is expected in early 2027.<sup id="ref-C-58"><a href="#note-C-58">[58]</a></sup>
 
 #### C.3.3 Warning
 
@@ -953,18 +985,31 @@ COVID-19 killed **73,766** people in England and Wales in 2020 (12.1% of all dea
 - **Vaccination policy** is advised by the **JCVI**, an expert committee meeting three times a year.
   <sup id="ref-C-20"><a href="#note-C-20">[20]</a></sup>
 - A **Pandemic Preparedness Strategy** was published on **25 March 2026**, replacing the 2011
-  influenza strategy; findings from Exercise Pegasus are due in winter 2026.
+  influenza strategy; the strategy said full findings from Exercise Pegasus were due in winter 2026.
   <sup id="ref-C-21"><a href="#note-C-21">[21]</a></sup>
+- The December 2026 update to the **Biological Security Strategy implementation report** says the
+  Biothreats Radar is operational across **14 government departments and agencies** and was validated
+  during Exercise Pegasus. Over the following 12 months the government intends to embed exercise
+  lessons, adapt response planning for non-respiratory pathogens and prepare a draft **All Pandemic
+  Hazards Bill**.<sup id="ref-C-54"><a href="#note-C-54">[54]</a></sup>
 
 **Stockpiles.** The UK holds **UK-wide CBRN stockpiles** and **UK-wide pandemic stockpiles** of
 antibiotics, antivirals, vaccines, fluids and needles/syringes, plus **England-only pandemic PPE**.
 Hospital medicines suppliers must hold at least **8 weeks'** stock and NHS Supply Chain around
 **4 weeks**. Scotland, Wales and Northern Ireland hold their own PPE stocks.
-<sup id="ref-C-22"><a href="#note-C-22">[22]</a></sup>
+<sup id="ref-C-22"><a href="#note-C-22">[22]</a></sup> A Welsh Government disclosure published on
+**14 December 2026** sets out the Welsh target: **12 weeks' supply** of aprons, face shields, Type IIR
+masks, fluid-repellent gowns and hand sanitiser/wipes, and at least **16 weeks** of FFP3 respirators and
+examination gloves, covering primary and secondary healthcare and social care. These targets remain
+under review while the four governments consider the Inquiry's procurement recommendations.<sup id="ref-C-53"><a href="#note-C-53">[53]</a></sup>
 
-**Inquiry.** The UK COVID-19 Inquiry has finished public hearings; the sixth report (Care Sector) was
-published **20 October 2026**, the seventh (Test, Trace, Isolate) is due **19 November 2026**, and "a
-further four reports will follow".<sup id="ref-C-23"><a href="#note-C-23">[23]</a></sup>
+**Inquiry.** The UK COVID-19 Inquiry has finished public hearings and published seven reports.<sup id="ref-C-23"><a href="#note-C-23">[23]</a></sup>
+The seventh, **Test, Trace and Isolate**, was published on
+**19 November 2026**. Its nine recommendations cover diagnostic capacity, scalable manual and digital
+contact tracing, practical and financial support for isolation, border controls, aligned communications,
+better data and a single adaptable UK-wide system developed with local and public-health bodies. The
+remaining three reports — children and young people, economic response, and impact on society — are due
+in the first half of 2027.<sup id="ref-C-52"><a href="#note-C-52">[52]</a></sup>
 
 #### C.8.3 Warning
 
@@ -1190,6 +1235,17 @@ telecommunications cables**.<sup id="ref-C-1"><a href="#note-C-1">[1]</a></sup>
   advisories and supports victims.
 - **Ofcom** and sector regulators oversee resilience; the **NIS Regulations** impose security and
   incident-reporting duties on essential services.
+- The **Cyber Security and Resilience (Network and Information Systems) Bill** completed its
+  parliamentary passage on **14 December 2026** and was awaiting Royal Assent at this document's review
+  date. It would extend the regime to data centres, medium and large managed service providers, large
+  load controllers and designated critical suppliers, with initial incident notification within **24
+  hours** and a fuller report within **72 hours**. Most operational duties require commencement and
+  secondary legislation; they were not yet in force.<sup id="ref-C-55"><a href="#note-C-55">[55]</a></sup>
+- The **National Cyber Action Plan**, published **9 December 2026**, contains more than 40 commitments
+  to 2028. Announced measures include a ransomware-payment ban for public-sector and critical national
+  infrastructure organisations, mandatory ransomware reporting for medium and large businesses, a
+  national Cyber Shield and support for recovery planning and the NCSC Early Warning Service. These are
+  policy commitments, not a new household duty.<sup id="ref-C-56"><a href="#note-C-56">[56]</a></sup>
 - The Civil Contingencies Act framework applies if an attack causes an "emergency" as defined in B.2.
 
 #### C.11.3 Warning
@@ -1254,6 +1310,12 @@ transport, CBRN attacks, conventional attacks on infrastructure and cyber attack
   family assistance centres.
 - The **Terrorism Act 2000** and the **Counter-Terrorism and Border Security Act 2019** provide
   powers.
+- **Martyn's Law** — the Terrorism (Protection of Premises) Act 2025 — is expected to commence in
+  **spring 2027**, not before. In November 2026 the Security Industry Authority published standard-tier
+  planning and enhanced-tier documentation tools covering evacuation, invacuation, lockdown and
+  communications. Final statutory guidance on the SIA's regulatory and enforcement functions followed on
+  **15 December 2026**. The new tools are for preparation; they do not replace a venue's operational
+  response plan.<sup id="ref-C-57"><a href="#note-C-57">[57]</a></sup>
 
 #### C.12.3 Warning
 
@@ -1598,6 +1660,10 @@ Register.<sup id="ref-C-1"><a href="#note-C-1">[1]</a></sup>
 - The **Environment Agency** (England) and **Natural Resources Wales** manage water resources and can
   impose **hosepipe bans** and, in severe drought, drought orders and emergency drought orders.
 - Water companies publish drought plans; the government convenes the National Drought Group.
+- **England:** the Water Management Grant opened on **30 November 2026**, offering up to **£15
+  million** for farm reservoirs and water-storage projects. The application window closes **23 February
+  2027** and is not first-come, first-served; applicants may apply before planning and abstraction
+  permissions are finalised.<sup id="ref-C-59"><a href="#note-C-59">[59]</a></sup>
 - UKHSA issues heat-health alerts with the Met Office. [VERIFY: current alert naming]
 
 #### C.18.3 Warning
@@ -1680,9 +1746,6 @@ National Risk Register 2026.<sup id="ref-C-1"><a href="#note-C-1">[1]</a></sup>
 
 
 
-13. <span id="note-B-15">[https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/](https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/) — call 999 only for a life-threatening emergency; calling 999 does not guarantee an ambulance and you may be advised to make your own way. Retrieved 2026-10-26.</span> [&#8593;](#ref-B-13)
-14. <span id="note-B-16">[https://beready.campaign.gov.uk/be-informed-about-hazards/](https://beready.campaign.gov.uk/be-informed-about-hazards/) — pay attention to official sources; check local radio, local TV and reliable online sources; beware misleading information online. Retrieved 2026-10-26.</span> [&#8593;](#ref-B-14)
-
 ### Notes
 
 1. <span id="note-C-1">National Risk Register 2026, PDF — natural and environmental hazards (coastal, fluvial and surface water flooding, wildfire, severe space weather, storms, heat, low temperatures, drought, poor air quality), accidents and systems failures (including reservoir/dam collapse and loss of drinking water), and human/animal/plant health. [https://assets.publishing.service.gov.uk/media/6a50d66b1228eb26a4cab76c/National_Risk_Register_2026.pdf](https://assets.publishing.service.gov.uk/media/6a50d66b1228eb26a4cab76c/National_Risk_Register_2026.pdf). Retrieved 2026-10-26.</span> [&#8593;](#ref-C-1)
@@ -1707,7 +1770,7 @@ National Risk Register 2026.<sup id="ref-C-1"><a href="#note-C-1">[1]</a></sup>
 20. <span id="note-C-20">[https://www.gov.uk/government/groups/joint-committee-on-vaccination-and-immunisation](https://www.gov.uk/government/groups/joint-committee-on-vaccination-and-immunisation) — the JCVI is an expert advisory committee meeting three times a year, chaired by Professor Wei Shen Lim. Retrieved 2026-10-26.</span> [&#8593;](#ref-C-20)
 21. <span id="note-C-21">[https://www.gov.uk/government/publications/pandemic-preparedness-strategy-building-our-capabilities](https://www.gov.uk/government/publications/pandemic-preparedness-strategy-building-our-capabilities) — Pandemic Preparedness Strategy published 25 March 2026, replacing the 2011 influenza strategy. Retrieved 2026-10-26.</span> [&#8593;](#ref-C-21)
 22. <span id="note-C-22">[https://www.gov.uk/government/publications/stockpiles-of-medical-products-held-by-dhsc/stockpiles-of-medical-products-held-by-the-department-of-health-and-social-care](https://www.gov.uk/government/publications/stockpiles-of-medical-products-held-by-dhsc/stockpiles-of-medical-products-held-by-the-department-of-health-and-social-care) — UK-wide CBRN and pandemic stockpiles, England-only pandemic PPE, 8 weeks' supplier stock, NHS Supply Chain ~4 weeks, and separate devolved PPE stocks. Retrieved 2026-10-26.</span> [&#8593;](#ref-C-22)
-23. <span id="note-C-23">[https://covid19.public-inquiry.uk/](https://covid19.public-inquiry.uk/) — public hearings finished; Module 6 report published 20 October 2026; Module 7 due 19 November 2026; further reports to follow. Retrieved 2026-10-26.</span> [&#8593;](#ref-C-23)
+23. <span id="note-C-23">GOV.UK, UK COVID-19 Inquiry collection — public hearings finished; seven reports published, with three more due by mid-2027: [https://www.gov.uk/government/collections/uk-covid-19-inquiry](https://www.gov.uk/government/collections/uk-covid-19-inquiry). Retrieved 2026-12-18.</span> [&#8593;](#ref-C-23)
 24. <span id="note-C-24">[https://www.hse.gov.uk/comah/introduction.htm](https://www.hse.gov.uk/comah/introduction.htm) — COMAH Regulations 2015 implementing Seveso III, upper and lower tiers, and the joint competent authority. Retrieved 2026-10-26.</span> [&#8593;](#ref-C-24)
 25. <span id="note-C-25">[https://www.hse.gov.uk/comah/comah-establishments.htm](https://www.hse.gov.uk/comah/comah-establishments.htm) and the public register search at [https://notifications.hse.gov.uk/COMAH2015/Search.aspx](https://notifications.hse.gov.uk/COMAH2015/Search.aspx). Retrieved 2026-10-26.</span> [&#8593;](#ref-C-25)
 26. <span id="note-C-26">[https://www.daera-ni.gov.uk/articles/comah-public-information-northern-ireland](https://www.daera-ni.gov.uk/articles/comah-public-information-northern-ireland) — 28 establishments with public information in Northern Ireland (11 upper tier, 17 lower tier). Retrieved 2026-10-26.</span> [&#8593;](#ref-C-26)
@@ -1734,7 +1797,16 @@ National Risk Register 2026.<sup id="ref-C-1"><a href="#note-C-1">[1]</a></sup>
 47. <span id="note-C-47">[https://www.gov.uk/government/publications/statutory-security-of-supply-report-2025/statutory-security-of-supply-report-2025](https://www.gov.uk/government/publications/statutory-security-of-supply-report-2025/statutory-security-of-supply-report-2025) and [https://www.centrica.com/our-businesses/infrastructure/centrica-energy-storage-cesplus/](https://www.centrica.com/our-businesses/infrastructure/centrica-energy-storage-cesplus/) — eight storage facilities, 3.2 bcm maximum capacity, 117 mcm/day deliverability, 8% of NTS winter 2024/25 demand; Rough holds about 54 bcf. Retrieved 2026-10-26.</span> [&#8593;](#ref-C-47)
 48. <span id="note-C-48">EDF Energy power station pages (Torness, Heysham 1, Heysham 2, Hartlepool, Sizewell B) and [https://www.edfenergy.com/media-centre/uk-energy-security-supported-further-nuclear-power-station-life-extensions](https://www.edfenergy.com/media-centre/uk-energy-security-supported-further-nuclear-power-station-life-extensions) — capacities 1,190 MW, 1,155 MW, 1,230 MW, 1,185 MW and 1,198 MW; about 12% of UK demand; AGR stations expected to run until March 2030. Retrieved 2026-10-26.</span> [&#8593;](#ref-C-48)
 49. <span id="note-C-49">[https://www.gov.uk/government/news/end-to-coal-power-brought-forward-to-october-2024](https://www.gov.uk/government/news/end-to-coal-power-brought-forward-to-october-2024) — from October 2024 Great Britain no longer uses coal to generate electricity; coal fell from about 40% in 2012 to zero. Retrieved 2026-10-26.</span> [&#8593;](#ref-C-49)
-50. <span id="note-C-50">[https://www.mi5.gov.uk/threats-and-advice/threat-levels](https://www.mi5.gov.uk/threats-and-advice/threat-levels) — UK terrorism threat level SEVERE ("an attack is highly likely"), raised from SUBSTANTIAL on 30 April 2026; Northern Ireland-related terrorism in NI is SUBSTANTIAL. Retrieved 2026-10-26.</span> [&#8593;](#ref-C-50)
+50. <span id="note-C-50">[https://www.mi5.gov.uk/threats-and-advice/terrorism-threat-levels](https://www.mi5.gov.uk/threats-and-advice/terrorism-threat-levels) — UK terrorism threat level SEVERE ("an attack is highly likely"), raised from SUBSTANTIAL on 30 April 2026; Northern Ireland-related terrorism in NI is SUBSTANTIAL. Retrieved 2026-12-18.</span> [&#8593;](#ref-C-50)
+51. <span id="note-C-51">Environment Agency, "New flood and coastal strategy to put communities at heart of climate plans", 8 December 2026 — FCERM strategy consultation closes 12 January 2027; proposed partnerships, warnings, preparedness, insurance and infrastructure measures; £4.2 billion from April 2026 to March 2029 intended to benefit 200,000 properties. [https://www.gov.uk/government/news/new-flood-and-coastal-strategy-to-put-communities-at-heart-of-climate-plans](https://www.gov.uk/government/news/new-flood-and-coastal-strategy-to-put-communities-at-heart-of-climate-plans). Retrieved 2026-12-18.</span> [&#8593;](#ref-C-51)
+52. <span id="note-C-52">UK COVID-19 Inquiry, Module 7 Report — Test, Trace and Isolate, 19 November 2026 — findings and nine recommendations; remaining Modules 8–10 due in the first half of 2027: [https://covid19.public-inquiry.uk/reports/module-7-report-test-trace-isolate/](https://covid19.public-inquiry.uk/reports/module-7-report-test-trace-isolate/); GOV.UK publication page: [https://www.gov.uk/government/publications/uk-covid-19-inquiry-test-trace-and-isolate-module-7-report](https://www.gov.uk/government/publications/uk-covid-19-inquiry-test-trace-and-isolate-module-7-report). Retrieved 2026-12-18.</span> [&#8593;](#ref-C-52)
+53. <span id="note-C-53">Welsh Government, ATISN 26-0289 — PPE Stockpile, 14 December 2026 — 12-week and 16-week product targets, health and social-care coverage, and ongoing four-government consideration of Module 5: [https://www.gov.wales/sites/default/files/publications/2026-12/atisn26-0289_0.pdf](https://www.gov.wales/sites/default/files/publications/2026-12/atisn26-0289_0.pdf). Retrieved 2026-12-18.</span> [&#8593;](#ref-C-53)
+54. <span id="note-C-54">UK Biological Security Strategy: Implementation Report, July 2025–July 2026, updated 8 December 2026 — Biothreats Radar across 14 departments and agencies, Pegasus validation, and next-year commitments on lessons, non-respiratory response plans and a draft All Pandemic Hazards Bill: [https://www.gov.uk/government/publications/uk-biological-security-strategy-implementation-report-july-2025-july-2026/uk-biological-security-strategy-implementation-report-july-2025-july-2026](https://www.gov.uk/government/publications/uk-biological-security-strategy-implementation-report-july-2025-july-2026/uk-biological-security-strategy-implementation-report-july-2025-july-2026). Retrieved 2026-12-18.</span> [&#8593;](#ref-C-54)
+55. <span id="note-C-55">UK Parliament, Cyber Security and Resilience (Network and Information Systems) Bill — final text agreed 14 December 2026, awaiting Royal Assent at review: [https://bills.parliament.uk/bills/4035/](https://bills.parliament.uk/bills/4035/) and [https://bills.parliament.uk/bills/4035/stages](https://bills.parliament.uk/bills/4035/stages); GOV.UK summary, updated 3 November 2026 — expanded scope, 24/72-hour reporting and phased implementation: [https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/summary-of-the-bill](https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/summary-of-the-bill). Retrieved 2026-12-18.</span> [&#8593;](#ref-C-55)
+56. <span id="note-C-56">Cabinet Office, National Cyber Action Plan, 9 December 2026 — more than 40 commitments to 2028 and the three pillars: [https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html](https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html); launch announcement — ransomware measures, Cyber Shield, Early Warning and recovery support: [https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan](https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan). Retrieved 2026-12-18.</span> [&#8593;](#ref-C-56)
+57. <span id="note-C-57">Security Industry Authority, "New tools to support preparation for Martyn's Law", 9 November 2026 — expected spring 2027 commencement and standard/enhanced-tier tools: [https://www.gov.uk/government/news/new-tools-to-support-preparation-for-martyns-law](https://www.gov.uk/government/news/new-tools-to-support-preparation-for-martyns-law); SIA section 12 statutory guidance, 15 December 2026 — regulatory, information-gathering, inspection and enforcement approach: [https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-section-12-guidance/terrorism-protection-of-premises-act-2025-section-12-guidance](https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-section-12-guidance/terrorism-protection-of-premises-act-2025-section-12-guidance). Retrieved 2026-12-18.</span> [&#8593;](#ref-C-57)
+58. <span id="note-C-58">Welsh Government, "£500,000 to protect firefighters and strengthen resilience", 27 November 2026 — wildfire PPE funding and review expected in early 2027: [https://www.gov.wales/500000-protect-firefighters-and-strengthen-resilience](https://www.gov.wales/500000-protect-firefighters-and-strengthen-resilience). Retrieved 2026-12-18.</span> [&#8593;](#ref-C-58)
+59. <span id="note-C-59">Defra, "Environment Secretary launches £43 million schemes to test farming tech, boost climate resilience and build reservoirs", 19 November 2026 — up to £15 million Water Management Grant, applications from 30 November 2026 to 23 February 2027, not first-come, first-served: [https://www.gov.uk/government/news/environment-secretary-launches-43-million-schemes-to-test-farming-tech-boost-climate-resilience-and-build-reservoirs](https://www.gov.uk/government/news/environment-secretary-launches-43-million-schemes-to-test-farming-tech-boost-climate-resilience-and-build-reservoirs). Retrieved 2026-12-18.</span> [&#8593;](#ref-C-59)
 
 ---
 
@@ -2211,6 +2283,8 @@ and freezer doors closed.<sup id="ref-C-11"><a href="#note-C-11">[11]</a></sup>
 | **Police and Criminal Evidence Act 1984 (PACE)** | Police powers of stop, search, arrest and detention |
 | **Terrorism Act 2000** | Terrorism offences, proscription, stop and search powers |
 | **Counter-Terrorism and Border Security Act 2019** | Further counter-terrorism powers, including at borders |
+| **Terrorism (Protection of Premises) Act 2025 — Martyn's Law** | Public-protection procedures and measures for qualifying premises and events; expected to commence in spring 2027. The SIA published preparation tools in November and statutory regulatory guidance on 15 December 2026.<sup id="ref-G-7"><a href="#note-G-7">[7]</a></sup> |
+| **Cyber Security and Resilience (Network and Information Systems) Bill** | Final text agreed on 14 December 2026 and awaiting Royal Assent at review; proposed expansion of the NIS regime and 24/72-hour reporting are not yet operational duties.<sup id="ref-G-8"><a href="#note-G-8">[8]</a></sup> |
 | **Reserve Forces Act 1996** | Call-out of reservists |
 | **Radiation (Emergency Preparedness and Public Information) Regulations 2019** | Nuclear emergency planning and public information |
 | **COMAH Regulations 2015** | Major accident hazard sites |
@@ -2321,6 +2395,8 @@ guarantee by a further **five years**.
 4. <span id="note-G-4">[https://www.gov.uk/government/publications/bellwin-scheme-guidance-notes-for-claims/bellwin-scheme-of-emergency-financial-assistance-to-local-authorities-guidance-notes-for-claims](https://www.gov.uk/government/publications/bellwin-scheme-guidance-notes-for-claims/bellwin-scheme-of-emergency-financial-assistance-to-local-authorities-guidance-notes-for-claims) — Bellwin scheme under s.155 Local Government and Housing Act 1989; threshold 0.2% of the calculated annual budget; eligible costs include rest centres, evacuation and B&B, temporary mortuaries and emergency food; insurable costs excluded. Retrieved 2026-10-26.</span> [&#8593;](#ref-G-4)
 5. <span id="note-G-5">[https://www.gov.uk/government/publications/flood-recovery-framework-guidance-for-local-authorities-in-england/flood-recovery-framework-guidance-for-local-authorities-in-england](https://www.gov.uk/government/publications/flood-recovery-framework-guidance-for-local-authorities-in-england/flood-recovery-framework-guidance-for-local-authorities-in-england) — Community Recovery Grant (~£500), Business Recovery Grant (~£2,500), 100% council tax discount and business rates relief for at least 3 months (rateable value under £10 million). Retrieved 2026-10-26.</span> [&#8593;](#ref-G-5)
 6. <span id="note-G-6">[https://www.gov.uk/government/news/government-payments-for-communities-affected-by-flooding](https://www.gov.uk/government/news/government-payments-for-communities-affected-by-flooding) — Storm Henk payments: up to £500 per household, £2,500 per SME, £5,000 Property Flood Resilience Repair Grant, £25,000 Farming Recovery Fund, plus rates and council tax relief. Retrieved 2026-10-26.</span> [&#8593;](#ref-G-6)
+7. <span id="note-G-7">Security Industry Authority, understanding Martyn's Law and the SIA's regulatory role — scope, tiers and expected spring 2027 commencement: [https://www.gov.uk/guidance/understanding-martyns-law-and-the-sias-role-as-regulator](https://www.gov.uk/guidance/understanding-martyns-law-and-the-sias-role-as-regulator); section 12 statutory guidance, 15 December 2026: [https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-section-12-guidance/terrorism-protection-of-premises-act-2025-section-12-guidance](https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-section-12-guidance/terrorism-protection-of-premises-act-2025-section-12-guidance). Retrieved 2026-12-18.</span> [&#8593;](#ref-G-7)
+8. <span id="note-G-8">UK Parliament, Cyber Security and Resilience (Network and Information Systems) Bill — passage and current status: [https://bills.parliament.uk/bills/4035/](https://bills.parliament.uk/bills/4035/); GOV.UK summary of reforms and phased implementation: [https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/summary-of-the-bill](https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/summary-of-the-bill). Retrieved 2026-12-18.</span> [&#8593;](#ref-G-8)
 
 ---
 
@@ -2525,15 +2601,16 @@ official kit, precisely because Emergency Alerts and the internet may fail toget
 
 ### Appendix 5 — Sources
 
-Every source is listed in the numbered notes at the end of each chapter, with its retrieval date
-(**26 October 2026** unless stated otherwise). This appendix is an **index** into those lists rather
-than a second copy, so the same source never exists in two versions.
+Every source is listed in the numbered notes at the end of each chapter, with its own retrieval date.
+Sources from the initial review are dated **26 October 2026**; later updates carry their actual review
+date. This appendix is an **index** into those lists rather than a second copy, so the same source never
+exists in two versions.
 
 | Chapter | Subject | Sources | Notes |
 |---|---|---|---|
-| A | Quick reference: alerts, numbers, radio | 5 | end of part A |
-| B | Civil contingencies, NRR, responders, military, law | 14 | end of part B |
-| C | Scenarios | 36 | end of part C |
+| A | Quick reference: alerts, numbers, radio | 6 | end of part A |
+| B | Civil contingencies, NRR, responders, military, law | 19 | end of part B |
+| C | Scenarios | 59 | end of part C |
 | D–H | Locations, reserves, preparedness, law, checklists | see chapter notes | end of each chapter |
 
 **Primary sources used** (full citations and dates in the notes):
@@ -2548,12 +2625,15 @@ than a second copy, so the same source never exists in two versions.
 - **HSE** — COMAH and pipelines; **ONR** — nuclear sites and emergency arrangements.
 - **NHS England / UKHSA / devolved public health** — emergency care, stockpiles, pandemic planning.
 - **ONS** — COVID-19 mortality.
+- **UK Parliament / SIA / BBC / devolved governments** — current Bill passage, Martyn's Law guidance,
+  Radio 4 longwave closure, and Welsh stockpile and wildfire updates.
 - **Flood Re / Pool Re** — insurance schemes.
 
 ### Appendix 6 — Change log
 
 | Version | Date | Change |
 |---|---|---|
+| 0.2 | 2026-12-18 | Official-update review: radio correction; CCA review, LRF standards and Homeland Joint Command; flood, pandemic, cyber, Martyn's Law, Welsh wildfire and drought updates. |
 | 0.1 | 2026-10-26 | First draft: structure, core facts, sources. |
 
 ### Appendix 7 — How to update this document
@@ -2561,7 +2641,7 @@ than a second copy, so the same source never exists in two versions.
 1. **Every 6 months:** phone numbers, radio frequencies, insurance schemes, priority registers.
 2. **Every year:** legislation, the National Risk Register (now updated dynamically), Local Resilience
    Forum risk registers.
-3. **On change:** edit the Markdown, bump `VERSION`, add a row to Appendix 6, rebuild.
+3. **On change:** edit the Markdown, bump `VERSION`, update Appendix 6 and `CHANGELOG.md`, rebuild.
 4. **Build:** `./build.sh` produces a versioned PDF and ZIM from this Markdown.
 5. **Print** part A separately and keep it with your kit.
 
@@ -2574,5 +2654,5 @@ than a second copy, so the same source never exists in two versions.
 > document. **In an emergency, always follow official instructions** from the radio, Emergency Alert,
 > emergency services, council and Local Resilience Forum.
 
-*Version 0.1 — 26 October 2026. Compiled from public sources; not an official government publication.
+*Version 0.2 — 18 December 2026. Compiled from public sources; not an official government publication.
 Use at your own risk; no liability. In an emergency, always follow official instructions.*
