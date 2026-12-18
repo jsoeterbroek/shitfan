@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3 — 2026-12-18
+
+- Reviewed the 15 December Let's Get Ready webinar and its walkthrough of the unpublished draft Community Preparedness Handbook against version 0.2.
+- Clarified that 72 hours is a preparedness starting point, not a prediction that the emergency will end.
+- Added kit inventory and rotation, household sanitation, pet, and flood-keepsake planning.
+- Added offline information relays, local resource mapping, and voluntary community-support safeguarding and boundaries.
+- Corrected the household-plan wording in the communication plan and refreshed the printable checklist.
+- Rebuilt the versioned PDF and ZIM outputs.
+
 ## 0.2 — 2026-12-18
 
 - Reviewed official UK and devolved-government publications released after the initial 26 October 2026 research date.

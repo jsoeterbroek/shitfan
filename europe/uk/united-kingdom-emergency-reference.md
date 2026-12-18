@@ -2,7 +2,7 @@
 title: "United Kingdom — Emergency Reference"
 subtitle: "What the government plans, and what to do, when the internet is down"
 region: "Europe/United Kingdom"
-version: "0.2"
+version: "0.3"
 date: "2026-12-18"
 language: "en"
 status: draft
@@ -33,7 +33,7 @@ CONVENTIONS
 > If official instructions (radio, TV, Emergency Alert, emergency services) differ from this
 > document, **follow the official instruction**.
 
-**Version 0.2 — 18 December 2026.** Unofficial publication, compiled from public sources. Use **at
+**Version 0.3 — 18 December 2026.** Unofficial publication, compiled from public sources. Use **at
 your own risk**; the compilers accept **no liability**. See the colophon at the end.
 
 ---
@@ -2120,9 +2120,16 @@ stretched, and help cannot reach everyone at once. Being ready for three days me
 services can prioritise those who need them most.
 <sup id="ref-F-1"><a href="#note-F-1">[1]</a></sup>
 
+**Three days is a starting point, not a time limit.** The Let's Get Ready handbook walkthrough
+describes day one as immediate disruption, day two as household and neighbourhood coordination, and
+day three as the start of adjusting to continuing disruption. An emergency may end sooner or last
+much longer; keep following official instructions.<sup id="ref-F-7"><a href="#note-F-7">[7]</a></sup>
+
 **Build it gradually.** The official advice is to check what you already have, note what is missing,
 buy a little at a time during normal shopping, check every six months, and talk to your neighbours.
 <sup id="ref-C-6"><a href="#note-C-6">[6]</a></sup>
+Keep a simple kit-contents and replenishment list with expiry dates; rotate food through normal use
+and replace it so the kit does not become forgotten or out of date.<sup id="ref-F-7-2"><a href="#note-F-7">[7]</a></sup>
 
 ### F.2 Emergency kit (official list)
 
@@ -2143,6 +2150,11 @@ buy a little at a time during normal shopping, check every six months, and talk 
 **Also useful:** a spare bag ("grab bag") ready to take if you must leave quickly; a winter car kit
 (torch, in-car charger, warm clothes and blankets, high-visibility clothing, jump leads, food and
 drink, shovel, first aid kit).<sup id="ref-C-6"><a href="#note-C-6">[6]</a></sup>
+
+**Household-specific additions.** The draft Let's Get Ready handbook also prompts readers to plan
+for sanitation and household waste when water or power is limited, and to keep any basic tools,
+spare keys and adapters needed for their home. These supplement the official list rather than
+replacing it.<sup id="ref-F-7-3"><a href="#note-F-7">[7]</a></sup>
 
 ### F.3 Water and food quantities
 
@@ -2188,8 +2200,10 @@ and freezer doors closed.<sup id="ref-C-11"><a href="#note-C-11">[11]</a></sup>
 4. Agree **who checks on whom**, especially anyone living alone.
 5. Add emergency contacts and medical information to your phone ("ICE" / "Medical ID").
 6. Swap details with neighbours; consider a street messaging group.
-7. Give your **noodle plan** to family, neighbours and the out-of-area contact.
+7. Give your **household emergency plan** to family, neighbours and the out-of-area contact.
 8. Teach children when and how to call 999.
+9. Agree how verified information will reach anyone without internet, a working phone or a radio —
+   for example, a named neighbour and a regular check-in time.<sup id="ref-F-7-4"><a href="#note-F-7">[7]</a></sup>
 <sup id="ref-C-6"><a href="#note-C-6">[6]</a></sup>
 
 ### F.7 Documents and money
@@ -2200,6 +2214,8 @@ and freezer doors closed.<sup id="ref-C-11"><a href="#note-C-11">[11]</a></sup>
 - Keep them with your kit, in a waterproof bag.
 - Keep cash — coins and notes — as well as cards.
 - Keep a written record of insurance policy numbers and emergency contacts.
+- If you are at flood risk, include irreplaceable photographs and keepsakes in your plan and move
+  them to safety early. Never delay evacuation for possessions.<sup id="ref-F-7-5"><a href="#note-F-7">[7]</a></sup>
 
 ### F.8 Mental health and resilience
 
@@ -2232,13 +2248,20 @@ and freezer doors closed.<sup id="ref-C-11"><a href="#note-C-11">[11]</a></sup>
   <sup id="ref-F-1"><a href="#note-F-1">[1]</a></sup>
 - **People in insecure housing or using food banks** are explicitly considered by the campaign.
   <sup id="ref-F-1"><a href="#note-F-1">[1]</a></sup>
-- **Pets:** plan now — many rest centres cannot take animals.
+- **Pets:** plan food and water, medication, up-to-date ID, and leads, harnesses or carriers; arrange
+  alternative accommodation because many rest centres cannot take animals.<sup id="ref-F-7-6"><a href="#note-F-7">[7]</a></sup>
 
 ### F.10 Community and volunteering
 
 - Talk to your neighbours; swap contact details and agree who checks on whom.
   <sup id="ref-C-6"><a href="#note-C-6">[6]</a></sup>
 - Join or start a street or building messaging group.
+- Map local risks, needs, skills, equipment and safe community spaces, including warm or cool
+  places; write down local contacts and work through existing residents' and community networks.<sup id="ref-F-7-7"><a href="#note-F-7">[7]</a></sup>
+- Offer **and ask for** help. Keep community support voluntary, safe and respectful, with clear
+  safeguarding and boundaries, especially around children, older people and anyone with health or
+  care needs. Sharing resources should supplement official household preparations, not replace
+  emergency services.<sup id="ref-F-7-8"><a href="#note-F-7">[7]</a></sup>
 - Volunteer: the **British Red Cross** (including its UK resilience work), **St John Ambulance**,
   **RNLI**, mountain rescue, and local flood action groups and community flood wardens.
   <sup id="ref-C-5"><a href="#note-C-5">[5]</a></sup>
@@ -2264,6 +2287,7 @@ and freezer doors closed.<sup id="ref-C-11"><a href="#note-C-11">[11]</a></sup>
 4. <span id="note-F-4">[https://www.cruse.org.uk/get-support/](https://www.cruse.org.uk/get-support/) — Cruse Bereavement Support helpline 0808 808 1677, with more than 80 local branches across England, Wales and Northern Ireland. Retrieved 2026-10-26.</span> [&#8593;](#ref-F-4)
 5. <span id="note-F-5">[https://www.publichealth.hscni.net/living-well/mental-health-and-wellbeing/lifeline](https://www.publichealth.hscni.net/living-well/mental-health-and-wellbeing/lifeline) — Lifeline 0808 808 8000, free, 24/7 crisis response helpline in Northern Ireland. Retrieved 2026-10-26.</span> [&#8593;](#ref-F-5)
 6. <span id="note-F-6">[https://www.gov.uk/prepare](https://www.gov.uk/prepare) — "Play your part": see how you can volunteer and support your community during an emergency; also signposting to the Priority Services Register, Ready Scotland and NI Direct. Retrieved 2026-10-26.</span> [&#8593;](#ref-F-6)
+7. <span id="note-F-7">Let's Get Ready Lewes, "Let's Get Ready Webinar recording", published 15 December 2026 — walkthrough of the unpublished draft Community Preparedness Handbook: 72 hours and accessibility (13:26–22:10); household planning, sanitation, pets, maps and keepsakes (26:16–38:03); community spaces, asking for help, safeguarding and boundaries (38:42–41:51); kit inventory and rotation (42:04–43:06). The speakers explicitly say the draft will not be shared until trials and final checks are complete (44:33–47:09). [https://www.youtube.com/watch?v=W-U1J1xBYrU](https://www.youtube.com/watch?v=W-U1J1xBYrU). Retrieved 2026-12-18.</span> [&#8593;](#ref-F-7) [&#8593;](#ref-F-7-2) [&#8593;](#ref-F-7-3) [&#8593;](#ref-F-7-4) [&#8593;](#ref-F-7-5) [&#8593;](#ref-F-7-6) [&#8593;](#ref-F-7-7) [&#8593;](#ref-F-7-8)
 
 ---
 
@@ -2412,10 +2436,13 @@ guarantee by a further **five years**.
 - [ ] Printed copies of ID, birth certificates, insurance, medical instructions
 - [ ] Written contact list and medication list
 - [ ] First aid kit
-- [ ] Baby formula and nappies, or pet food and water, if relevant
+- [ ] Baby formula and nappies, or pet food, water, medication, ID and lead/carrier, if relevant
+- [ ] Kit contents and expiry dates recorded; food rotated and replaced
+- [ ] Sanitation and household waste plan for loss of water or sewerage
 - [ ] Household emergency plan written and discussed
 - [ ] Meeting points agreed (near home, outside the area)
 - [ ] Out-of-area contact agreed
+- [ ] Named neighbour and check-in time for anyone without internet, a working phone or a radio
 - [ ] Know how to turn off gas, electricity and water
 - [ ] Smoke alarms tested monthly
 - [ ] Priority Services Register checked
@@ -2629,10 +2656,16 @@ exists in two versions.
   Radio 4 longwave closure, and Welsh stockpile and wildfire updates.
 - **Flood Re / Pool Re** — insurance schemes.
 
+**Community-practice source added in 0.3:**
+
+- **Let's Get Ready Lewes** — webinar walkthrough of its unpublished draft Community Preparedness
+  Handbook; used for household and neighbourhood practice in F, not as a source of official policy.
+
 ### Appendix 6 — Change log
 
 | Version | Date | Change |
 |---|---|---|
+| 0.3 | 2026-12-18 | Let's Get Ready webinar and draft-handbook walkthrough: 72-hour clarification, kit rotation, sanitation, pet and keepsake planning, offline information relays, and safe community support. |
 | 0.2 | 2026-12-18 | Official-update review: radio correction; CCA review, LRF standards and Homeland Joint Command; flood, pandemic, cyber, Martyn's Law, Welsh wildfire and drought updates. |
 | 0.1 | 2026-10-26 | First draft: structure, core facts, sources. |
 
@@ -2654,5 +2687,5 @@ exists in two versions.
 > document. **In an emergency, always follow official instructions** from the radio, Emergency Alert,
 > emergency services, council and Local Resilience Forum.
 
-*Version 0.2 — 18 December 2026. Compiled from public sources; not an official government publication.
+*Version 0.3 — 18 December 2026. Compiled from public sources; not an official government publication.
 Use at your own risk; no liability. In an emergency, always follow official instructions.*
