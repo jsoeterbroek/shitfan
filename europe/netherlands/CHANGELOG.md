@@ -2,6 +2,7 @@
 
 ## 0.4 — 2026-12-18
 
+- De LCP-V-samenwerking van LVVN, CBL en ketenpartners en de Regeling weerbaarheid kritieke entiteiten levensmiddelensector toegevoegd, inclusief de melddrempels voor kritieke entiteiten.
 - Omvang van het staatsnoodrecht en noodbepalingen in de Telecommunicatiewet toegevoegd.
 - Top Nationale Weerbaarheid van 23 november 2026 verwerkt.
 - Aangekondigde NAVO-oefening CMX'27 en Week van de Weerbaarheid in 2027 toegevoegd.

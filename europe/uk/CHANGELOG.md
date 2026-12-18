@@ -2,6 +2,7 @@
 
 ## 0.3 — 2026-12-18
 
+- Added Defra's Food Preparedness Group and its two subgroups, plus the commitment to develop a Food Resilience Plan with industry by the end of 2027.
 - Reviewed the 15 December Let's Get Ready webinar and its walkthrough of the unpublished draft Community Preparedness Handbook against version 0.2.
 - Clarified that 72 hours is a preparedness starting point, not a prediction that the emergency will end.
 - Added kit inventory and rotation, household sanitation, pet, and flood-keepsake planning.
