@@ -915,6 +915,20 @@ System Operator** balances gas and electricity. **Food supply** is led by Defra 
 Emergency powers under the Civil Contingencies Act allow rationing and requisition, within the limits
 in B.2.
 
+Defra established the **Food Preparedness Group (FPG)** in **October 2026**. It brings together
+government, industry and civil society to prepare for **acute** risks (for example extreme weather,
+input shocks or major incidents) and **catastrophic** risks (for example widespread infrastructure
+failures or major global supply-chain disruptions). Its **Supply Chain Food Preparedness Group**
+covers industry and supply-chain resilience; its **Local and Household Food Preparedness Group**
+covers local access to food and household preparedness. The FPG is advisory: it does not replace the
+responsibilities or decision-making authority of Defra, other public bodies or participating
+organisations.<sup id="ref-C-60"><a href="#note-C-60">[60]</a></sup>
+
+Meeting summaries for **23 and 25 November 2026** say Defra aims to develop a **Food Resilience Plan
+by the end of 2027**, in partnership with industry. Both subgroups were to discuss the plan's
+framework in the new year; these summaries describe a future commitment, not a completed plan.
+<sup id="ref-C-61"><a href="#note-C-61">[61]</a></sup>
+
 #### C.7.3 Warning
 
 - Empty shelves, purchase limits, forecourt closures.
@@ -1807,6 +1821,8 @@ National Risk Register 2026.<sup id="ref-C-1"><a href="#note-C-1">[1]</a></sup>
 57. <span id="note-C-57">Security Industry Authority, "New tools to support preparation for Martyn's Law", 9 November 2026 — expected spring 2027 commencement and standard/enhanced-tier tools: [https://www.gov.uk/government/news/new-tools-to-support-preparation-for-martyns-law](https://www.gov.uk/government/news/new-tools-to-support-preparation-for-martyns-law); SIA section 12 statutory guidance, 15 December 2026 — regulatory, information-gathering, inspection and enforcement approach: [https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-section-12-guidance/terrorism-protection-of-premises-act-2025-section-12-guidance](https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-section-12-guidance/terrorism-protection-of-premises-act-2025-section-12-guidance). Retrieved 2026-12-18.</span> [&#8593;](#ref-C-57)
 58. <span id="note-C-58">Welsh Government, "£500,000 to protect firefighters and strengthen resilience", 27 November 2026 — wildfire PPE funding and review expected in early 2027: [https://www.gov.wales/500000-protect-firefighters-and-strengthen-resilience](https://www.gov.wales/500000-protect-firefighters-and-strengthen-resilience). Retrieved 2026-12-18.</span> [&#8593;](#ref-C-58)
 59. <span id="note-C-59">Defra, "Environment Secretary launches £43 million schemes to test farming tech, boost climate resilience and build reservoirs", 19 November 2026 — up to £15 million Water Management Grant, applications from 30 November 2026 to 23 February 2027, not first-come, first-served: [https://www.gov.uk/government/news/environment-secretary-launches-43-million-schemes-to-test-farming-tech-boost-climate-resilience-and-build-reservoirs](https://www.gov.uk/government/news/environment-secretary-launches-43-million-schemes-to-test-farming-tech-boost-climate-resilience-and-build-reservoirs). Retrieved 2026-12-18.</span> [&#8593;](#ref-C-59)
+60. <span id="note-C-60">GOV.UK, "Food Preparedness Group", published 19 October 2026 — establishment in October 2026, role, acute and catastrophic risks, and the two subgroups: [https://www.gov.uk/government/groups/food-preparedness-group](https://www.gov.uk/government/groups/food-preparedness-group); Food Preparedness Group terms of reference, 19 October 2026 — advisory status, scope and decision-making: [https://assets.publishing.service.gov.uk/media/6ad631a2dfa45fcb6753cc17/Food_Preparedness_Group___Terms_of_reference.pdf](https://assets.publishing.service.gov.uk/media/6ad631a2dfa45fcb6753cc17/Food_Preparedness_Group___Terms_of_reference.pdf). Retrieved 2026-12-18.</span> [&#8593;](#ref-C-60)
+61. <span id="note-C-61">Defra, Supply Chain Food Preparedness Group meeting summary, 23 November 2026, and Local and Household Food Preparedness Group meeting summary, 25 November 2026 — the aim to develop a Food Resilience Plan with industry by the end of 2027 and future framework discussions: [https://assets.publishing.service.gov.uk/media/6b169ebb50b5854d96d52f13/Meeting_summary_SCFPG_23_Nov_2026.pdf](https://assets.publishing.service.gov.uk/media/6b169ebb50b5854d96d52f13/Meeting_summary_SCFPG_23_Nov_2026.pdf) and [https://assets.publishing.service.gov.uk/media/6b169f0fb04836b2d1124008/Meeting_summary_LHFPG_25_Nov_2026.pdf](https://assets.publishing.service.gov.uk/media/6b169f0fb04836b2d1124008/Meeting_summary_LHFPG_25_Nov_2026.pdf). Retrieved 2026-12-18.</span> [&#8593;](#ref-C-61)
 
 ---
 
