@@ -4,6 +4,7 @@
 #europe/*/*.pdf
 europe/*/*.zim
 !europe/netherlands/nederland-noodreferentie-0.4.zim
+!europe/uk/united-kingdom-emergency-reference-0.3.zim
 africa/*/*.pdf
 africa/*/*.zim
 
