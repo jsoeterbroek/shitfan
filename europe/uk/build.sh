@@ -60,7 +60,7 @@ make_illustration() {
     done
 
     if [[ -n "$font" ]] && "$IM" -size 48x48 "xc:#1b4965" -font "$font" \
-        -fill white -pointsize 16 -gravity center -annotate +0+0 'NL' "$out" 2>/dev/null \
+        -fill white -pointsize 16 -gravity center -annotate +0+0 'UK' "$out" 2>/dev/null \
         && [[ -s "$out" ]]; then
       return 0
     fi
@@ -78,7 +78,7 @@ import sys
 from PIL import Image, ImageDraw
 img = Image.new("RGB", (48, 48), "#1b4965")
 d = ImageDraw.Draw(img)
-d.text((16, 18), "NL", fill="white")
+d.text((16, 18), "UK", fill="white")
 img.save(sys.argv[1])
 PY
     return 0
